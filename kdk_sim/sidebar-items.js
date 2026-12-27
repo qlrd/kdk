@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["SIZE_RATIO"],"enum":["CliError"],"fn":["map_event","map_key","parse_size"],"struct":["Cli","SimInput"]};

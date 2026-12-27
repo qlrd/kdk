@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["MnemonicError"],"fn":["dice_mnemonic","entropy_to_mnemonic"],"struct":["GameMnemonic"],"trait":["SensitiveGame"],"type":["DiceMnemonic"]};
