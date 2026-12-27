@@ -24,6 +24,16 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
+      - name: Install SDL2 (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libsdl2-dev
+
+      - name: Install SDL2 (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          brew install sdl2
+          echo "LIBRARY_PATH=$(brew --prefix)/lib" >> "$GITHUB_ENV"
+
       - name: Build workspace
         run: cargo build --workspace --all-targets
 

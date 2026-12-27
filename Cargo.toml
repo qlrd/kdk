@@ -5,12 +5,12 @@ members = [
     "crates/kdk-entropy",
     "crates/kdk-mnemonic",
     "crates/kdk-platform",
-    "crates/kdk-ui"
+    "crates/kdk-ui",
+    "crates/kdk-sim"
     # "crates/kdk-kef",
     # "crates/kdk-menu",
     # "crates/kdk-psbt",
     # "crates/kdk-qr",
-    # "crates/kdk-sim",
     # "crates/kdk-splash",
     # "crates/kdk-wallet",
     # "crates/kdk-wallet-py",

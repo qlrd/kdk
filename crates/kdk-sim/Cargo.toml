@@ -1,0 +1,14 @@
+[package]
+name = "kdk-sim"
+version = "0.0.1"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Desktop simulator for KDK"
+
+[dependencies]
+kdk-platform = { path = "../kdk-platform" }
+kdk-ui = { path = "../kdk-ui" }
+embedded-graphics = { version = "0.8", default-features = false }
+embedded-graphics-simulator = { version = "0.8" }
+clap = { version = "4.6.10", features = ["derive"] }
